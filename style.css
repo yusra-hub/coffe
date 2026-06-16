@@ -1,0 +1,1238 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+@font-face {
+    font-family: "Poppins-Medium.ttf";
+    src: url(fonts/Poppins-Medium.ttf);
+}
+
+@font-face {
+    font-family: "FleurDeLeah-Regular.ttf";
+    src: url(fonts/FleurDeLeah-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Poppins-Light.ttf";
+    src: url(fonts/Poppins-Light.ttf);
+}
+
+/*section 1*/
+.section1 {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5)), url(images/coffe.jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    animation: slider 18s linear infinite;
+
+}
+@keyframes slider {
+    0%{
+        background-image: url(images/back1.jpg);
+    }
+    30%{
+        background-image: url(images/backk2.jpeg);
+    }
+     60%{
+        background-image: url(images/slide.jpg);
+    }
+     100%{
+        background-image: url(images/coffe.jpg);
+    }
+}
+/*naVBAR*/
+.div1 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    left: 10%;
+    gap: 40px;
+    margin: 0;
+    padding: 50px 0;
+    color: white;
+    text-transform: capitalize;
+    font-size: 17px;
+    font-family: "Poppins-Medium.ttf";
+}
+
+li:hover {
+    color: #f79861 !important;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+h3 {
+    gap: 30px;
+    margin: 0;
+    padding: 40px 0;
+    color: white;
+    text-transform: capitalize;
+   font-family: "FleurDeLeah-Regular.ttf";
+    font-weight: 500;
+    position: relative;
+    left: 5%;
+    font-size: 40px;
+}
+
+h3:hover {
+    color: #f79861 !important;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+.para {
+    color: white;
+    text-transform: capitalize;
+    font-size: 17px;
+    font-family: "Poppins-Medium.ttf";
+    padding: 40px 0;
+    position: relative;
+    left: 5%;
+}
+
+.para:hover {
+    color: #f79861 !important;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+button {
+    color: white;
+    text-transform: capitalize;
+    font-size: 15px;
+    font-family: "Poppins-Medium.ttf";
+    position: relative;
+    right: 5%;
+}
+
+.btn {
+    border: 1px solid rgba(240, 132, 8, 0.8);
+    background-color: rgba(212, 121, 17, 0.9);
+    border-radius: 50px;
+    padding: 7px;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+    width: 130px;
+}
+
+button:hover {
+    animation: bounce 0.6s;
+    transition: transform 0.5s ease;
+    box-shadow: 0 0 10px rgba(212, 121, 17, 0.9), 0 0 20px rgba(212, 121, 17, 0.9), 0 0 40px rgba(212, 121, 17, 0.9);
+
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    30% {
+        transform: translateY(-10px);
+    }
+
+    50% {
+        transform: translateY(0);
+    }
+
+    70% {
+        transform: translateY(-4px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .section1 {
+        height: 80vh;
+        background-position: center;
+    }
+
+
+    .div1 {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        position: relative;
+        top: 130px;
+
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        padding: 10px 0;
+    }
+
+    h3 {
+        padding: 10px 0;
+        left: 0;
+    }
+
+    .para {
+        padding: 5px 0;
+        left: 0;
+    }
+
+    button {
+        right: 0;
+    }
+
+    .section1 {
+        height: 80vh;
+    }
+}
+
+.div2 {
+    padding: 5% 0;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    right: 20%;
+
+}
+
+.para2 {
+    color: white;
+    text-transform: capitalize;
+    font-size: 17px;
+    font-family: "Poppins-Light.ttf";
+    font-weight: 100;
+}
+
+.span1 {
+    font-size: 140px;
+    font-family: "FleurDeLeah-Regular.ttf";
+}
+.span1:hover{
+       opacity: 0;
+  transform: translateX(-100px);
+  animation: slideIn 3s ease forwards;
+}
+@keyframes slideIn {
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.btn1 {
+    border: 1px solid rgba(240, 132, 8, 0.8);
+    background-color: rgba(212, 121, 17, 0.9);
+    border-radius: 50px;
+    padding: 9px;
+    position: relative;
+    left: 16%;
+    top: -50px;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+    width: 130px;
+
+}
+
+@media only screen and (max-width : 480px) {
+    .para {
+        display: none;
+    }
+
+    .span {
+        display: none;
+    }
+
+    .div2 {
+        display: none;
+    }
+
+    .btn1 {
+        display: none;
+    }
+}
+
+/*section 1 end */
+
+
+/* section 2 */
+.div3 {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    right: 5%;
+    padding: 3% 0;
+
+}
+
+.span2 {
+    font-family: "FleurDeLeah-Regular.ttf";
+    color: rgba(73, 10, 10, 0.8);
+    font-weight: 900;
+    font-size: 90px;
+    position: relative;
+    bottom: 10%;
+}
+.span2:hover{
+       opacity: 0;
+  transform: translateX(-100px);
+  animation: slideIn 3s ease forwards;
+}
+@keyframes slideIn {
+    
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.para3 {
+    padding: 10% 0;
+    font-family: "Poppins-Light.ttf";
+    font-size: 17px;
+    color: rgba(10, 10, 10, 0.7);
+    line-height: 40px;
+
+
+}
+
+.img1 {
+    height: 500px;
+    width: 530px;
+    position: relative;
+    left: 7%;
+    animation: slideMove 2s infinite alternate ease-in-out;
+}
+
+@keyframes slideMove {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(40px);
+    }
+
+}
+
+.btn2 {
+    border: 1px solid rgba(240, 132, 8, 0.8);
+    background-color: rgba(212, 121, 17, 0.9);
+    border-radius: 50px;
+    padding: 9px;
+    position: relative;
+    left: 8%;
+    top: -190px;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+    width: 130px;
+}
+
+.btn2:hover {
+    box-shadow: 0 0 10px rgba(212, 121, 17, 0.9), 0 0 20px rgba(212, 121, 17, 0.9), 0 0 40px rgba(212, 121, 17, 0.9);
+}
+
+@media only screen and  (max-width: 480px) {
+
+    .div3 {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        right: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .span2 {
+        font-size: 40px;
+        bottom: 0;
+    }
+
+    .para3 {
+        font-size: 14px;
+        line-height: 26px;
+        padding: 10px 0;
+    }
+
+    .img1 {
+        width: 50%;
+        height: auto;
+        left: 0;
+        margin-top: 20px;
+    }
+
+    .btn2 {
+        position: relative;
+        margin-top: 10px;
+        left: 170px;
+        top: 0;
+    }
+}
+
+/*section 2 end*/
+/*section 3*/
+.div4 {
+   
+    display: flex;
+    justify-content: flex-start;
+
+
+}
+
+.div5 {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 50px;
+}
+
+.span3 {
+    font-family: "FleurDeLeah-Regular.ttf";
+    color: rgba(73, 10, 10, 0.8);
+    font-weight: 900;
+    font-size: 90px;
+
+}
+.span3:hover{
+       opacity: 0;
+  transform: translateX(-100px);
+  animation: slideIn 3s ease forwards;
+}
+@keyframes slideIn {
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.para4 {
+    font-family: "Poppins-Light.ttf";
+    font-size: 17px;
+    color: rgba(10, 10, 10, 0.7);
+    word-spacing: 10px;
+    text-align: center;
+}
+
+.div6 {
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+
+}
+
+.chlid1 {
+    border: 1px solid rgba(2, 2, 2, 0.3);
+    height: 360px;
+    width: 280px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.chlid1:hover {
+  transform: scale(1.05);
+}
+.chlide1.active {
+  transform: scale(1.2) rotate(5deg);
+  background: crimson;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.imgchild {
+    height: 180px;
+    width: 280px;
+    border-radius: 10px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+
+}
+
+
+.imgchild:hover {
+    animation: zoomIn 2s ease-in-out;
+
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.span4 {
+    font-family: "Poppins-Medium.ttf";
+    color: rgba(73, 10, 10, 0.8);
+    font-weight: 900;
+    font-size: 25px;
+    position: relative;
+    bottom: 10px;
+
+}
+.span4:hover{
+       opacity: 0;
+  transform: translateX(-100px);
+  animation: slideIn 3s ease forwards;
+}
+@keyframes slideIn {
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.para5 {
+    font-family: "Poppins-Light.ttf";
+    font-size: 17px;
+    color: rgba(10, 10, 10, 0.7);
+    position: relative;
+    top: 19px;
+}
+
+.btn3 {
+    border: 1px solid rgba(240, 132, 8, 0.8);
+    background-color: rgba(212, 121, 17, 0.9);
+    border-radius: 50px;
+    padding: 9px;
+    width: 130px;
+    position: relative;
+    top: 19px;
+}
+@media only screen and (max-width: 480px) {
+
+    .div4 {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .div5 {
+        bottom: 0;
+        padding: 10px;
+    }
+
+    .span3 {
+        font-size: 40px;   
+        text-align: center;
+    }
+
+    .para4 {
+        font-size: 14px;
+        word-spacing: 3px;
+        padding: 0 10px;
+    }
+
+    .div6 {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .chlid1 {
+        width: 90%; 
+        height:300px;
+    }
+
+    .imgchild {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+
+    .span4 {
+        font-size: 20px;
+        bottom: 5px;
+    }
+
+    .para5 {
+        font-size: 14px;
+        top: 10px;
+        padding: 0 10px;
+    }
+
+    .btn3 {
+        width: 110px;
+        padding: 7px;
+        top:10px;
+        font-size: 14px;
+    }
+}
+/*section 3 end*/
+/*section 4 */
+.div7 {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 90px;
+}
+
+.span5 {
+    font-family: "FleurDeLeah-Regular.ttf";
+    color: rgba(73, 10, 10, 0.8);
+    font-weight: 900;
+    font-size: 90px;
+}
+.span5:hover{
+       opacity: 0;
+  transform: translateX(-100px);
+  animation: slideIn 3s ease forwards;
+}
+@keyframes slideIn {
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.para6 {
+    font-family: "Poppins-Light.ttf";
+    font-size: 17px;
+    color: rgba(10, 10, 10, 0.7);
+    word-spacing: 10px;
+    text-align: center;
+}
+
+.div8 {
+    display: flex;
+    justify-content: flex-end;
+}
+.div9{
+     display: flex;
+     justify-content: center;
+     gap: 20px;
+     position: relative;
+     bottom: 50px;
+    }
+.chlid2{
+   border: 1px solid rgba(2, 2, 2, 0.3);
+    height: 230px;
+    width: 260px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+
+}
+.chlid2:hover {
+  transform: scale(1.05);
+}
+.chlide2.active {
+  transform: scale(1.2) rotate(5deg);
+  background: crimson;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.imgchild2{
+    position: relative;
+    top: 27px;
+}
+.para7{
+     font-family: "Poppins-Light.ttf";
+    font-size: 17px;
+    color: rgba(10, 10, 10, 0.7);
+    position: relative;
+    top: 19px;
+}
+.span6{
+     font-family: "Poppins-Medium.ttf";
+    color: rgba(73, 10, 10, 0.8);
+    font-weight: 900;
+    font-size: 25px;
+}
+.span6:hover{
+       opacity: 0;
+  transform: translateX(-100px);
+  animation: slideIn 3s ease forwards;
+}
+@keyframes slideIn {
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.div10{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.span7{
+    font-family: "FleurDeLeah-Regular.ttf";
+    color: rgba(73, 10, 10, 0.8);
+    font-weight: 900;
+    font-size: 50px;
+}
+.span7:hover{
+       opacity: 0;
+  transform: translateX(-100px);
+  animation: slideIn 3s ease forwards;
+}
+@keyframes slideIn {
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.para8{
+    font-family: "Poppins-Light.ttf";
+    font-size: 17px;
+    color: rgba(10, 10, 10, 0.7);
+    position: relative;
+    top: 19px;
+}
+.btn4{
+     border: 1px solid rgba(240, 132, 8, 0.8);
+    background-color: rgba(212, 121, 17, 0.9);
+    border-radius: 50px;
+    padding: 9px;
+    width: 130px;
+    position: relative;
+    top: 10px;
+    left: 45%;
+}
+@media only screen and (max-width: 480px) {
+
+    .div7 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        bottom: 0; 
+        padding: 10px;
+    }
+
+    .span5 {
+        font-size: 42px; 
+        line-height: 1.2;
+    }
+
+    .para6 {
+        font-size: 14px;
+        word-spacing: 3px;
+        padding: 0 10px;
+    }
+
+    .div8 {
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .div9 {
+        flex-direction: column; 
+        align-items: center;
+        gap: 15px;
+        bottom: 0;
+        padding: 10px;
+    }
+
+    .chlid2 {
+        width: 90%;  
+        height: auto;
+        padding: 15px;
+    }
+
+    .imgchild2 {
+        top: 0;
+        width: 60px;
+        height: auto;
+    }
+
+    .span6 {
+        font-size: 20px;
+        display: block;
+        margin-top: 10px;
+    }
+
+    .para7 {
+        font-size: 14px;
+        top: 0;
+        margin-top: 8px;
+    }
+      .span7{
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .para8{
+        font-size: 14px;
+        top: 10px;
+    }
+
+    .btn4{
+        width: 70%;
+        max-width: 200px;
+        left: 100px;
+        top: 10px;
+        padding: 10px;
+    }
+
+    .div10{
+        padding: 15px;
+    }
+
+}
+/*section 4 eng*/
+/*section 5 */
+.div11{
+    position: relative;
+    top: 30px;
+      background-image:  linear-gradient(rgba(8, 8, 8, 0.9), rgba(73, 10, 10, 0.6)),url(images/binibeans2.webp);
+    height: 60vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+
+}
+
+.child3{
+    display: flex;
+    justify-content: center;
+    padding: 7% 0;
+    position: relative;
+    right: 3%;
+}
+.span8{
+      font-family: "Poppins-medium.ttf";
+    color: antiquewhite;
+       font-size:30px;
+       text-transform: capitalize;      
+       position: relative;
+       bottom: 10px;
+}
+.span8:hover{
+       opacity: 0;
+  transform: translateX(-100px);
+  animation: slideIn 3s ease forwards;
+}
+@keyframes slideIn {
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.para9{
+    font-family: "Poppins-light.ttf";
+    color: rgba(243, 238, 230,0.8);
+       letter-spacing: 2px;
+       text-transform: capitalize;    
+       line-height: 40px;  
+
+}
+.btn5{
+     border: 1px solid rgba(240, 132, 8, 0.8);
+    background-color: rgba(212, 121, 17, 0.9);
+    border-radius: 50px;
+    padding: 9px;
+    width: 130px;
+    position: relative;
+    top: 19px;
+    left: 5px;
+}
+.img3{
+    height: 350px;
+    width: 270px;
+    position: relative;
+    left:10%;
+}
+.img4{
+    height: 442px;
+    width: 300px;
+    position: relative;
+    left: 37.1%;
+    bottom:90px ;
+}
+@media only screen and (max-width: 480px){
+
+    .div11{
+        height: auto;
+        padding: 30px 15px;
+    }
+
+    .child3{
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        padding: 20px 10px;
+    }
+
+    .span8{
+        font-size: 22px;
+    }
+
+    .para9{
+        font-size: 14px;
+        letter-spacing: 1px;
+        line-height: 22px;
+    }
+
+    .btn5{
+        width: 70%;
+        max-width: 200px;
+    }
+
+    .img3, .img4{
+        display: none;
+    }
+}
+/*section 5 end*/
+/*section 6*/
+.div12{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 60px;
+}
+.span9{
+     font-family: "FleurDeLeah-Regular.ttf";
+    color: rgba(73, 10, 10, 0.8);
+    font-weight: 900;
+    font-size: 50px;
+}
+.span9:hover{
+       opacity: 0;
+  transform: translateX(-100px);
+  animation: slideIn 3s ease forwards;
+}
+@keyframes slideIn {
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.para10{
+     font-family: "Poppins-Light.ttf";
+    font-size: 17px;
+    color: rgba(10, 10, 10, 0.7);
+    position: relative;
+    top: 19px;
+}
+.divimg{
+    display: flex;
+    justify-content: flex-end;
+}
+.aboutdiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      border: 1px solid rgba(2, 2, 2, 0.3);
+    height: 530px;
+    width: 800px;
+    margin: 0 auto; 
+      box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.divimg2{
+  position: relative;
+  right: 8%;
+  bottom: 33%;
+}
+.img5{
+    height: 200px;
+    width: 300px;
+}
+.divpara{
+   
+    align-items: center;
+    text-align: center;
+    position: relative;
+    right: 18%;
+    top: 8%;
+       color: rgb(12, 11, 11, );
+       font-family: "FleurDeLeah-Regular.ttf";
+       font-size: 25px;
+
+}
+.span10{
+       color: rgba(73, 10, 10, 0.8);
+    font-weight: 900;
+    font-size: 40px;
+    position: relative;
+    top: 10px;
+}
+.span11{
+     color: rgba(12, 11, 11,0.7 );
+     position: relative;
+     top: 15px;
+}
+.img6{
+    position: relative;
+    top: 30px;
+}
+.divimg3{
+    position: relative;
+    bottom:140px;
+}
+@media only screen and  (max-width: 480px){
+
+    .div12{
+        flex-direction: column;
+        text-align: center;
+        top: 20px;
+    }
+
+    .span9{
+        font-size: 30px;
+    }
+
+    .para10{
+        font-size: 14px;
+        top: 5px;
+        padding: 0 10px;
+    }
+
+    .aboutdiv{
+        width: 90%;
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .divimg{
+        justify-content: center;
+    }
+
+    .divimg2{
+        position: static;
+        margin-bottom: 10px;
+    }
+
+    .img5{
+        width: 100%;
+        height: auto;
+    }
+
+    .divpara{
+        position: static;
+        font-size: 18px;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .span10{
+        font-size: 26px;
+    }
+
+    .span11{
+        font-size: 14px;
+    }
+
+    .img6{
+        width: 80%;
+        height: auto;
+        top: 10px;
+    }
+
+    .divimg3{
+        position: static;
+        margin-top: 15px;
+    }
+}
+/*section 6 end*/
+/*section 7 */
+.background{
+     background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)), url(images/pribeans.png);
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+}
+.child4{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    top: 35%;
+
+}
+.span12{
+      font-family: "Poppins-medium.ttf";
+    color: antiquewhite;
+       font-size:40px;
+       text-transform: capitalize;   
+       position: relative;
+       bottom: 10%;
+
+}
+.para11{
+  color: antiquewhite;
+        font-family: "Poppins-light.ttf";
+
+   
+}
+
+input{
+width: 493px;
+border: 1px solid white;
+padding:  10px;
+ position: relative;
+    top:21% ;
+    border-radius: 20px;
+    border: 2px solid rgb(82, 76, 76) ;
+     animation: glow 2s infinite alternate;
+       margin: 0 auto;
+}
+
+@keyframes glow {
+  0%{
+    box-shadow: 0 0 5px #8b8282;
+  }
+  100%{
+    box-shadow: 0 0 20px #d8d0d0;
+  }
+}
+@media only screen and (max-width: 480px) {
+
+  .background{
+    height: 60vh;
+    padding: 20px;
+  }
+
+  .child4{
+    flex-direction: column; 
+    top: 25%;
+    padding: 0 15px;
+  }
+
+  .span12{
+    font-size: 24px; 
+    line-height: 1.3;
+    bottom: 0;
+  }
+
+  .para11{
+    font-size: 14px;
+    margin-top: 8px;
+  }
+
+  input{
+    width: 90%;
+    max-width: 280px;
+    padding: 8px;
+    top: 10%; 
+    font-size: 14px;
+    border-radius: 15px;
+  }
+}
+/*section 7 end */
+/*section 8 */
+.divfooter{
+     background-image: linear-gradient(to right, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5)), url(images/footerimg3.jfif);
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+     justify-content: space-evenly;
+     align-items: center;
+   
+}
+.chliddiv1{
+   height: 200px;
+   width: 300px;
+    color: white;
+}
+.chliddiv2{
+     height: 200px;
+   width: 200px;
+     color: white;
+     text-align: center;
+}
+.chliddiv3{
+     height: 200px;
+   width: 200px;
+    color: white;
+     text-align: center;
+
+}
+.chliddiv4{
+     height: 200px;
+   width: 300px;
+    color: white;
+}
+.span13{
+ font-size: 40px;
+  font-family: "FleurDeLeah-Regular.ttf";
+}
+.para12{
+     font-family: "Poppins-light.ttf";
+     font-size:11.3px;
+}
+.span14{
+ font-size: 40px;
+  font-family: "FleurDeLeah-Regular.ttf";
+}
+.para13{
+     font-family: "Poppins-light.ttf";
+     font-size:17px;
+}
+.para14{
+      font-family: "Poppins-light.ttf";
+     font-size:15px;
+}
+.vectorimg{
+    position: relative;
+    top: 15px;
+}
+@media (max-width: 480px){
+
+  .divfooter{
+    flex-direction: column;   
+    height: auto;           
+    padding: 30px 20px;
+    gap: 25px;
+
+    background-size: cover;
+    background-position: center;
+  }
+
+  .chliddiv1,
+  .chliddiv2,
+  .chliddiv3,
+  .chliddiv4{
+    width: 100%;   
+    height: auto;
+    text-align: center;
+  }
+
+  .span13,
+  .span14{
+    font-size: 26px; 
+  }
+
+  .para12{
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 8px;
+  }
+
+  .para13{
+    font-size: 14px;
+    margin-top: 8px;
+  }
+
+  .para14{
+    font-size: 13px;
+    margin-top: 6px;
+  }
+
+  .vectorimg{
+    top: 8px;
+  }
+}
+/*section 8 end */
+
+ 
